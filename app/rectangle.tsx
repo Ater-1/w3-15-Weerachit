@@ -16,7 +16,6 @@ export default function Rectangle() {
     return (
         <View style={styles.box}>
             <Text style={styles.textTitle}>คำนวณพื้นที่สี่เหลี่ยม</Text>
-            {/*<Button title="กลับไปหน้า 1"/>*/}
 
             <Text>ความกว้าง คือ {width} ชม.</Text>
             <Text>ความยาว คือ {length} ชม.</Text>
@@ -58,7 +57,7 @@ const styles = StyleSheet.create({
         borderWidth: 1,
         borderColor: "white",
         width: "80%",
-        borderRadius: 20
+        borderRadius:10
 
     }
 })
