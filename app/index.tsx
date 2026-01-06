@@ -17,7 +17,7 @@ export default function App(){
 const styles = StyleSheet.create({
     box:{
         flex: 1,
-        backgroundColor: "black",
+        backgroundColor: "lightblue",
         justifyContent: "center",
         alignItems: "center",
         gap:20
