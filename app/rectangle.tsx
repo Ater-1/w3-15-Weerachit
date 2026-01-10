@@ -22,7 +22,8 @@ export default function Rectangle() {
 
             <Text>ความกว้าง คือ {width} ชม.</Text>
             <Text>ความยาว คือ {length} ชม.</Text>
-            
+             <Text>พื้นที่สี่เหลี่ยม คือ {area} ตร.ชม.</Text>
+             
             <TextInput style={styles.TextInput}
                 placeholder="กรอกความกว้าง"
                 placeholderTextColor="gray"
@@ -37,7 +38,7 @@ export default function Rectangle() {
                 onChangeText={(l) => setLength(Number(l))}
             />
 
-            <Text>พื้นที่สี่เหลี่ยม คือ {area} ตร.ชม.</Text>
+           
 
             <View style={{ flexDirection: "row", gap: 15 }}>
                 <Button title="HOME" onPress={() => router.navigate('/')} />
@@ -59,7 +60,7 @@ const styles = StyleSheet.create({
     textTitle: {
         fontSize: 22,
         fontWeight: "700",
-        color: "white",
+        color: "black",
     },
     TextInput: {
         borderWidth: 1,

@@ -20,8 +20,15 @@ export default function Mass() {
 
             <Text style={stylepute.textTitle}>คำนวณมวล</Text>
 
-            <Text>มวล คือ {density} kg</Text>
-            <Text>ปริมาตร คือ {amount} m3</Text>
+            <View style={stylepute.TextHaer}>
+               
+                <Text style={{ fontSize: 20, fontWeight: 600,  }}>มวล {density} kg / ปริมาณ {amount} m3</Text>
+                <Text style={{ fontSize: 20, fontWeight: 600, padding: 5 }}>ความหนาแน่น คือ </Text>
+                <Text style={{ marginBottom: 10, fontSize: 15, fontWeight:500 }}>{compute} kg/m3</Text>
+
+            </View>
+
+
 
             <TextInput style={stylepute.TextInput}
                 placeholder="กรอกค่ามวล"
@@ -30,14 +37,14 @@ export default function Mass() {
                 onChangeText={(m) => setDensity(Number(m))}
             />
 
+
             <TextInput style={stylepute.TextInput}
+
                 placeholder="กรอกค่าปริมาณ"
                 placeholderTextColor="black"
                 value={amount.toString()}
                 onChangeText={(a) => setAmount(Number(a))}
             />
-
-            <Text> ความหนาแน่น คือ {compute} kg/m3</Text>
 
             <View style={{ flexDirection: "row", gap: 15 }}>
                 <Button title="HOME" onPress={() => router.navigate('/')} />
@@ -57,7 +64,7 @@ const stylepute = StyleSheet.create({
         gap: 20
     },
     textTitle: {
-        fontSize: 22,
+        fontSize: 25,
         fontWeight: "700",
         color: "dlack",
     },
@@ -67,5 +74,13 @@ const stylepute = StyleSheet.create({
         width: "80%",
         borderRadius: 10
 
+    },
+    TextHaer: {
+        backgroundColor: "#00eaff",
+        justifyContent: "center",
+        alignItems: "center",
+        borderRadius: 10,
+        width: "90%"
     }
+
 })
