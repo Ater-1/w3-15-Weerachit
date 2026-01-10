@@ -42,7 +42,8 @@ export default function Rectangle() {
 
             <View style={{ flexDirection: "row", gap: 15 }}>
                 <Button title="HOME" onPress={() => router.navigate('/')} />
-                <Button title="คำนวณ" onPress={() => rectangleCal()} />\
+                <Button title="คำนวณ" onPress={() => rectangleCal()} />
+                
             </View>
 
         </View>
